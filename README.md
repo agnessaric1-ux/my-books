@@ -1,8 +1,12 @@
 # My Books / Moje knjige
 
-A simple book reader for Android 6 and newer. Opens **EPUB, PDF, DOC and DOCX**.
-Folders, recent books, favorites, bookmarks, large text and night mode.
-Works offline, with no ads, no account and no permissions.
+A simple book reader for Android 6 and newer. Opens **EPUB, PDF, MOBI/AZW, FB2, DOC, DOCX, ODT, RTF, CBZ, HTML and TXT**, also inside ZIP files.
+
+Library with list, grid and cover views, grouping by author, genre, series, language and more, sorting, search inside books,
+folders, recent books, favorites, bookmarks, tags, large text and night mode. In English and Croatian.
+
+Works offline, with no ads and no account. Access to the phone's files is only requested if you choose folders to scan.
+Copy-protected books do not open.
 
 **[Download the app](https://github.com/agnessaric1-ux/my-books/releases/latest/download/MyBooks.apk)**
 
